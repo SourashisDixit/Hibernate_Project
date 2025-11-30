@@ -1,0 +1,11 @@
+package com.jspider.dao;
+
+import com.jspider.entity.MovieEntity;
+
+interface MovieDao {
+
+    void addMovie(MovieEntity movieEntity);
+     MovieEntity getMovie(Long movieId);
+    void updateMovie(Long movieId);
+    void deleteMovie(Long movieId);
+}
